@@ -1,0 +1,9 @@
+# Never commit secrets or virtual environments
+.env
+.streamlit/secrets.toml
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
